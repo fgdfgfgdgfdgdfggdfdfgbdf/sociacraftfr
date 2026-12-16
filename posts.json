@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "author": "Léa",
+    "initials": "LÉ",
+    "time": "il y a 10 min",
+    "text": "Petite balade cet après-midi, le soleil était au rendez-vous ☀️"
+  },
+  {
+    "id": 2,
+    "author": "Karim",
+    "initials": "KA",
+    "time": "il y a 1 h",
+    "text": "Nouveau high score sur mon vieux jeu préféré 🎮 #retrogaming"
+  },
+  {
+    "id": 3,
+    "author": "Emma",
+    "initials": "EM",
+    "time": "il y a 2 h",
+    "text": "Recette de cookies testée et approuvée, je partage la recette demain ! 🍪"
+  },
+  {
+    "id": 4,
+    "author": "Théo",
+    "initials": "TH",
+    "time": "il y a 3 h",
+    "text": "Quelqu'un a des conseils pour bien débuter en pixelart ? #pixelart"
+  },
+  {
+    "id": 5,
+    "author": "Inès",
+    "initials": "IN",
+    "time": "il y a 5 h",
+    "text": "Concert hier soir, ambiance incroyable 🎶 Vivement le prochain !"
+  }
+]
