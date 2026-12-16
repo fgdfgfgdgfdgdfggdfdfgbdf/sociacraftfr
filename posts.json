@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "id": 1797443219431,
+    "author": "Invité",
+    "initials": "IN",
+    "date": "2026-12-16T17:46:59.431Z",
+    "device": "Android · Edge",
+    "sysIcon": "fa-android",
+    "navIcon": "fa-edge",
+    "ecran": "400×645",
+    "langue": "français",
+    "duree": "2 s",
+    "countryCode": "FR",
+    "countryName": "France",
+    "text": "salut"
+  }
+]
